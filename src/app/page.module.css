@@ -1,0 +1,16 @@
+.link {
+  background-color: var(--cor-principal);
+  color: white;
+  padding: 8px;
+  border-radius: 10px;
+  text-decoration: none;
+  width: fit-content;
+}
+
+.link:hover {
+  background-color: var(--cor-principal-escura);
+}
+
+.paragrafo {
+  text-align: justify;
+}

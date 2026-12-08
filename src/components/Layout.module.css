@@ -1,0 +1,37 @@
+.pagina {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.cabecalho {
+    background-color: var(--cor-principal);
+    display: flex;
+    color: white;
+    padding: 16px 32px;
+    gap: 16px;
+}
+
+.conteudo {
+    flex: 1;
+    padding: 16px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.rodape {
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 16px 32px;
+    text-align: center;
+}
+
+.paragrafo {
+    margin: 8px;
+}
+
+.rodape a {
+    display: block;
+    margin: 8px;
+}
