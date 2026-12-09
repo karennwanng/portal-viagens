@@ -13,7 +13,7 @@
 }
 
 .conteudo {
-    flex: 1;
+    flex: 1; /* empurra o rodapé para fim da página. */
     padding: 16px 32px;
     display: flex;
     flex-direction: column;

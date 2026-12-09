@@ -6,3 +6,14 @@
     aspect-ratio: 4 / 3;
 }
 
+/* 
+    aspect-ratio => proporção da foto largura é 4 partes para cada 3 de altura.
+
+    object-fit => preenche a caixa e corta o que sobra.
+
+    object-position => escolhe qual parte vai ser mostrada.
+
+    width => largura total que a foto vai ocupar.
+
+    height: auto => ele trabalha junto com o aspect-ratio para tratar a altura das imagens.
+*/

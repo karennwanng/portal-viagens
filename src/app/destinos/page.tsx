@@ -2,7 +2,7 @@ import Layout from "@/components/Layout";
 import CardDestino from "@/components/CardDestino";
 import styles from "./page.module.css";
 
-
+// As imagens ficam em uma pasta public, mas a palavra public não é escrita no caminho.
 const lugares = [
     { id: 1, nome: "Aurora Boreal", imagem: "/fotos/aurora-boreal.jpg", descricao: "Luzes verdes no céu estrelado, sobre a neve e as montanhas." },
     { id: 2, nome: "Bangkok", imagem: "/fotos/bangkok.jpg", descricao: "Torres ornamentadas de templos sob um céu azul." },
@@ -22,6 +22,7 @@ export default function Destinos() {
             <h1>Destinos</h1>
             <p>Escolha o seu destino e conte conosco para transformar a viagem em realidade. Cuidamos de passagens, hospedagem, traslados e passeios. </p>
             <div className={styles.cardLista}>
+                {/* key => serve para o react identificar cada card. */}
                 {lugares.map((lugar) => (
                     <CardDestino 
                     key={lugar.id}
@@ -34,4 +35,3 @@ export default function Destinos() {
         </Layout>
     )
 }
-

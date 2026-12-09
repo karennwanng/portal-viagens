@@ -14,3 +14,7 @@
 .paragrafo {
   text-align: justify;
 }
+
+/*
+  fit-content => limita a largura do botão para não esticar a página inteira.
+*/
